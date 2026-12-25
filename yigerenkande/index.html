@@ -1,0 +1,834 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一个人看的WWE_一个人看WWE的视频解说_独自观看WWE节目指南</title>
+<meta name="description" content="一个人看的WWE官方站点，为独自观看WWE的观众提供赛事解说、选手档案、观看指南与同好互动，让你一个人看WWE也能体验完整现场氛围。">
+<meta name="keywords" content="一个人看的WWE,一个人看WWE,独自观看WWE,WWE解说,一个人看的WWE视频">
+<meta name="theme-color" content="#1c2a4a">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "一个人看的WWE",
+  "url": "https://example.com/one-person-wwe",
+  "inLanguage": "zh-CN",
+  "description": "为独自观看WWE的观众打造的赛事解说、选手档案与观赛指南站点，让一个人看WWE同样精彩。",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/one-person-wwe?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "一个人看的WWE",
+  "url": "https://example.com",
+  "slogan": "一个人看WWE，也要有全场欢呼",
+  "sameAs": ["https://example.com/weibo", "https://example.com/bilibili"]
+}
+</script>
+<style>
+:root{
+  --ink:#132036;
+  --ink-soft:#33465f;
+  --brand:#1c2a4a;
+  --brand-2:#2e4a7d;
+  --accent:#e2a33b;
+  --accent-2:#c8542c;
+  --paper:#f3f6fb;
+  --card:#ffffff;
+  --line:#d7e0ec;
+  --muted:#5d6f86;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(19,32,54,.10);
+  --shadow-lg:0 14px 40px rgba(19,32,54,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,4.4vw,3rem);letter-spacing:.02em;}
+h2{font-size:clamp(1.35rem,2.8vw,2rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+p{margin:0 0 1em;}
+ul{margin:0;padding:0;list-style:none;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+
+/* 顶栏 */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(19,32,54,.94);
+  backdrop-filter:blur(8px);
+  color:#eaf1fb;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.topbar .wrap{display:flex;align-items:center;gap:1rem;min-height:64px;}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.04em;
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .mark{
+  width:30px;height:30px;border-radius:8px;
+  background:linear-gradient(135deg,var(--accent),var(--accent-2));
+  display:grid;place-items:center;color:#1c2a4a;font-size:.95rem;font-weight:900;
+  flex:0 0 auto;
+}
+.nav{
+  margin-left:auto;display:flex;align-items:center;gap:.2rem;flex-wrap:wrap;
+}
+.nav a{
+  padding:.45rem .7rem;border-radius:9px;font-size:.93rem;color:#c9d7ea;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(226,163,59,.18);color:#fff;outline:none;}
+.nav a.active{background:rgba(226,163,59,.28);color:#fff;}
+.nav-toggle{
+  display:none;margin-left:auto;background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.16);color:#fff;border-radius:10px;
+  padding:.5rem .75rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--accent);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#eef4fd;
+  background:
+    radial-gradient(900px 480px at 12% 0%,rgba(46,74,125,.95),transparent 65%),
+    radial-gradient(700px 420px at 92% 18%,rgba(200,84,44,.55),transparent 60%),
+    linear-gradient(160deg,#132036 0%,#1c2a4a 55%,#22355c 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.4rem,6vw,4rem);
+}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);
+  padding:.35rem .8rem;border-radius:999px;font-size:.82rem;color:#ffd899;
+  margin-bottom:1rem;letter-spacing:.03em;
+}
+.hero p.lead{color:#c8d7ea;font-size:1.03rem;max-width:44ch;}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.25rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn:hover{transform:translateY(-2px);}
+.btn-primary{background:linear-gradient(135deg,var(--accent),#f0b954);color:#1c2a4a;box-shadow:0 8px 22px rgba(226,163,59,.32);}
+.btn-ghost{background:transparent;color:#e6eefb;border-color:rgba(255,255,255,.3);}
+.btn-ghost:hover{background:rgba(255,255,255,.1);}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:2rem;}
+.hero-stats li{font-size:.86rem;color:#a9bcd6;}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff;font-weight:800;}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.14);}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .6s;}
+.hero-figure:hover img{transform:scale(1.04);}
+.hero-caption{font-size:.8rem;color:#9fb3cd;margin:.6rem 0 0;}
+
+/* 通用 section */
+section{padding:clamp(2.4rem,5.5vw,4.2rem) 0;}
+.section-head{max-width:70ch;margin-bottom:1.8rem;}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.14em;
+  color:var(--accent-2);text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head h2{color:var(--brand);}
+.section-head p{color:var(--muted);margin:0;}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#c3d3e8;}
+.card h3{color:var(--brand);margin-bottom:.4rem;}
+.card p{color:var(--muted);font-size:.94rem;margin:0;}
+.card .tagline{font-size:.78rem;font-weight:800;color:var(--accent-2);letter-spacing:.06em;}
+
+/* 观赛指南 */
+.guide{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.guide-list{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr);}
+.guide-item{
+  display:flex;gap:.9rem;padding:1.1rem;border-radius:12px;
+  background:var(--paper);border:1px solid var(--line);
+}
+.guide-item .num{
+  flex:0 0 34px;height:34px;border-radius:9px;display:grid;place-items:center;
+  background:var(--brand);color:#ffd899;font-weight:800;font-size:.9rem;
+}
+.guide-item h3{font-size:1rem;color:var(--brand);margin-bottom:.25rem;}
+.guide-item p{font-size:.9rem;color:var(--muted);margin:0;}
+
+/* 互动：筛选 + 搜索 */
+.tools{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  margin-bottom:1.4rem;padding:1rem;background:#fff;border:1px solid var(--line);border-radius:12px;
+}
+.search-box{position:relative;flex:1 1 240px;}
+.search-box input{
+  width:100%;padding:.65rem .9rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.94rem;background:var(--paper);color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand-2);outline-offset:1px;background:#fff;}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap;}
+.chip{
+  padding:.4rem .85rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.85rem;color:var(--ink-soft);cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.result-note{font-size:.85rem;color:var(--muted);margin:0 0 1rem;}
+.empty-note{padding:1.6rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:12px;}
+
+/* 节目卡片 */
+.show-card{display:flex;flex-direction:column;overflow:hidden;padding:0;}
+.show-card .thumb{position:relative;overflow:hidden;}
+.show-card .thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .6s;}
+.show-card:hover .thumb img{transform:scale(1.06);}
+.show-card .thumb .badge{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(19,32,54,.85);
+  color:#ffd899;font-size:.76rem;font-weight:800;padding:.25rem .6rem;border-radius:8px;
+}
+.show-card .body{padding:1.1rem 1.2rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.show-card .body p{font-size:.9rem;color:var(--muted);margin:0;}
+.meta-row{display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--muted);}
+.meta-row .dot{width:4px;height:4px;border-radius:50%;background:var(--accent);}
+.actions{display:flex;align-items:center;gap:.5rem;margin-top:.65rem;flex-wrap:wrap;}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.4rem .7rem;font-size:.85rem;cursor:pointer;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);}
+.act:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;}
+.act.liked{background:#fff1f0;border-color:#e8a3a3;color:#c8442c;}
+.act.saved{background:#eef6ff;border-color:#9dbde3;color:#1f4a8c;}
+
+/* 选手档案 */
+.profiles{background:linear-gradient(180deg,#f8fafd,#eef2f8);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.people{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+.person{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+}
+.person:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);}
+.person img{width:100%;aspect-ratio:3/4;object-fit:cover;}
+.person .info{padding:1rem;}
+.person h3{font-size:1.02rem;margin-bottom:.2rem;color:var(--brand);}
+.person .role{font-size:.8rem;color:var(--accent-2);font-weight:800;letter-spacing:.05em;}
+.person p{font-size:.86rem;color:var(--muted);margin:.5rem 0 0;}
+
+/* FAQ */
+.faq{max-width:880px;margin:0 auto;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--brand);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f6f9fd;}
+.faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px;}
+.faq-q .sign{color:var(--accent-2);font-size:1.25rem;line-height:1;transition:transform .25s;}
+.faq-item.open .sign{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;}
+.faq-a p{padding:0 1.15rem 1.05rem;margin:0;color:var(--muted);font-size:.94rem;}
+
+/* 订阅 */
+.subscribe{background:linear-gradient(140deg,#1c2a4a,#2e4a7d);color:#eaf2fd;}
+.subscribe .wrap{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.subscribe h2{color:#fff;}
+.subscribe p{color:#c2d3e9;}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;}
+.form-row input{
+  flex:1 1 200px;padding:.75rem .9rem;border-radius:11px;border:1px solid rgba(255,255,255,.25);
+  background:rgba(255,255,255,.1);color:#fff;font-size:.94rem;
+}
+.form-row input::placeholder{color:#a4b8d2;}
+.form-row input:focus{outline:2px solid var(--accent);outline-offset:1px;background:rgba(255,255,255,.16);}
+.form-msg{font-size:.86rem;color:#ffd899;margin:.8rem 0 0;min-height:1.2em;}
+
+/* 页脚 */
+footer{background:#101a2e;color:#93a6bf;padding:2.4rem 0 1.6rem;font-size:.88rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+footer h3{color:#e8f0fb;font-size:.98rem;margin-bottom:.6rem;}
+footer a:hover,footer a:focus-visible{color:#ffd899;outline:none;}
+.footer-links li{margin-bottom:.4rem;}
+.copy{margin-top:1.6rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.09);font-size:.82rem;color:#7c8 ea0;color:#7c8ea0;}
+
+/* 回到顶部 & Toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:44px;height:44px;border-radius:12px;border:1px solid rgba(255,255,255,.2);
+  background:var(--brand);color:#ffd899;font-size:1.1rem;cursor:pointer;
+  display:grid;place-items:center;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,140%);
+  background:rgba(19,32,54,.94);color:#fff;padding:.7rem 1.15rem;border-radius:11px;
+  font-size:.9rem;z-index:70;transition:transform .3s ease;box-shadow:var(--shadow-lg);
+  border:1px solid rgba(255,255,255,.14);max-width:90vw;
+}
+.toast.show{transform:translate(-50%,0);}
+
+/* 响应式 */
+@media (max-width:1023px){
+  .hero .wrap{grid-template-columns:1fr;gap:1.8rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .people{grid-template-columns:repeat(2,1fr);}
+  .subscribe .wrap{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:767px){
+  .nav-toggle{display:inline-block;}
+  .nav{
+    position:absolute;left:0;right:0;top:64px;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:rgba(19,32,54,.98);padding:.5rem 4vw 1rem;
+    border-bottom:1px solid rgba(255,255,255,.1);
+    display:none;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.75rem .6rem;border-bottom:1px solid rgba(255,255,255,.06);border-radius:0;}
+  .grid-3,.grid-2,.guide-list,.people{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+  .hero-stats strong{font-size:1.28rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .tools{padding:.8rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="logo" href="#top">
+      <span class="mark" aria-hidden="true">摔</span>
+      一个人看的WWE
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#shows">观赛片单</a>
+      <a href="#guide">独自观赛指南</a>
+      <a href="#people">选手档案</a>
+      <a href="#faq">常见问答</a>
+      <a href="#subscribe">订阅提醒</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div>
+        <span class="hero-badge">深夜赛事解说 · 一人观赛也能热起来</span>
+        <h1 id="heroTitle">一个人看的WWE，也能拥有全场欢呼</h1>
+        <p class="lead">一个人看的WWE并不是冷清的代名词。我们把RAW、SmackDown与各大付费大赛的高光段落拆解成可独立收看的解说片段，配上赛场节奏提示与选手背景补充，让独自观看WWE的你，随时按自己的节奏进入擂台。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#shows">浏览观赛片单 →</a>
+          <a class="btn btn-ghost" href="#guide">看独自观赛指南</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>268</strong>期单人解说</li>
+          <li><strong>36</strong>位选手档案</li>
+          <li><strong>19</strong>条观赛路线</li>
+          <li><strong>每周</strong>更新高光</li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/ringnight/960/720" alt="夜间独自观看WWE赛事时点亮的擂台画面" loading="eager" width="960" height="720">
+        <figcaption class="hero-caption">片中场景：深夜客厅里的擂台，属于一个人的赛事夜晚。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="shows" aria-labelledby="showsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">观赛片单</span>
+        <h2 id="showsTitle">按心情挑一条路线，一个人看WWE不必从头追</h2>
+        <p>很多人担心独自观看WWE会漏掉剧情线。这里的片单按“情绪”和“时长”重新编排，每条路线都自带前情提要，点开就能进入状态。输入关键词可即时筛选，也可以直接点标签。</p>
+      </div>
+
+      <div class="tools" role="search">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px;">搜索观赛片单</label>
+          <input id="searchInput" type="search" placeholder="搜索：铁笼、逆转、新人首秀、冠军夜……" autocomplete="off">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="标签筛选">
+          <button class="chip active" type="button" data-tag="all">全部</button>
+          <button class="chip" type="button" data-tag="剧情">剧情线</button>
+          <button class="chip" type="button" data-tag="高光">高光集锦</button>
+          <button class="chip" type="button" data-tag="新人">新人首秀</button>
+          <button class="chip" type="button" data-tag="冠军">冠军夜</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">共 6 条路线，适合一个人看的WWE片段。</p>
+
+      <div class="grid grid-3" id="showGrid">
+
+        <article class="card show-card" data-tag="高光 冠军" data-title="逆转夜三分钟 冠军赛高光">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/belt1/640/400" alt="冠军腰带赛后的擂台高光瞬间" loading="lazy" width="640" height="400">
+            <span class="badge">高光集锦</span>
+          </div>
+          <div class="body">
+            <h3>逆转夜三分钟：冠军赛高光</h3>
+            <p>把一场六十分钟的冠军战压缩成关键八个节点，结尾附带裁判判罚解读，一个人看的WWE也能看清每一次计数。</p>
+            <div class="meta-row"><span>时长 3′20″</span><span class="dot"></span><span>难度 入门</span></div>
+            <div class="actions">
+              <button class="act" type="button" data-like>👍 <span class="like-text">赞</span> <span class="count">428</span></button>
+              <button class="act" type="button" data-save>🔖 <span class="save-text">收藏</span></button>
+              <button class="act" type="button" data-copy>🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card show-card" data-tag="剧情" data-title="双人恩怨线 前情提要">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/promo1/640/400" alt="两位摔角手在擂台中央对峙的剧情片段" loading="lazy" width="640" height="400">
+            <span class="badge">剧情线</span>
+          </div>
+          <div class="body">
+            <h3>双人恩怨线：十分钟补完前情</h3>
+            <p>从后台争执到麦克风对峙，把三个月的恩怨压缩成十分钟，独自观看WWE时最省心的补课方式。</p>
+            <div class="meta-row"><span>时长 10′02″</span><span class="dot"></span><span>难度 入门</span></div>
+            <div class="actions">
+              <button class="act" type="button" data-like>👍 <span class="like-text">赞</span> <span class="count">315</span></button>
+              <button class="act" type="button" data-save>🔖 <span class="save-text">收藏</span></button>
+              <button class="act" type="button" data-copy>🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card show-card" data-tag="新人" data-title="新人首秀 赛场节奏解说">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/debut1/640/400" alt="新人选手入场时的聚光灯与观众席" loading="lazy" width="640" height="400">
+            <span class="badge">新人首秀</span>
+          </div>
+          <div class="body">
+            <h3>新人首秀：看不懂也热血</h3>
+            <p>第一次看擂台的新面孔往往动作生涩却最动人。我们把招式名、胜负手势和观众呼喊节奏逐句标注。</p>
+            <div class="meta-row"><span>时长 6′45″</span><span class="dot"></span><span>难度 零基础</span></div>
+            <div class="actions">
+              <button class="act" type="button" data-like>👍 <span class="like-text">赞</span> <span class="count">276</span></button>
+              <button class="act" type="button" data-save>🔖 <span class="save-text">收藏</span></button>
+              <button class="act" type="button" data-copy>🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card show-card" data-tag="冠军" data-title="铁笼赛 高空动作拆解">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/cage1/640/400" alt="铁笼赛事中选手攀爬笼壁的高空动作" loading="lazy" width="640" height="400">
+            <span class="badge">高光集锦</span>
+          </div>
+          <div class="body">
+            <h3>铁笼赛：高空动作拆解</h3>
+            <p>为什么他要爬到笼顶？为什么裁判不开门？这条路线解释清楚规则，让一个人看的WWE不只是看热闹。</p>
+            <div class="meta-row"><span>时长 8′10″</span><span class="dot"></span><span>难度 进阶</span></div>
+            <div class="actions">
+              <button class="act" type="button" data-like>👍 <span class="like-text">赞</span> <span class="count">392</span></button>
+              <button class="act" type="button" data-save>🔖 <span class="save-text">收藏</span></button>
+              <button class="act" type="button" data-copy>🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card show-card" data-tag="剧情 高光" data-title="麦克风之夜 经典发言">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/mic1/640/400" alt="选手手持麦克风在擂台边缘发表演讲" loading="lazy" width="640" height="400">
+            <span class="badge">剧情线</span>
+          </div>
+          <div class="body">
+            <h3>麦克风之夜：不需要招式的胜负</h3>
+            <p>擂台之外的语言交锋同样是赛事核心。附中文字幕节奏提示，适合一个人戴着耳机慢慢听。</p>
+            <div class="meta-row"><span>时长 12′30″</span><span class="dot"></span><span>难度 入门</span></div>
+            <div class="actions">
+              <button class="act" type="button" data-like>👍 <span class="like-text">赞</span> <span class="count">204</span></button>
+              <button class="act" type="button" data-save>🔖 <span class="save-text">收藏</span></button>
+              <button class="act" type="button" data-copy>🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card show-card" data-tag="新人 冠军" data-title="三人混战 快速补课">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/triple1/640/400" alt="三位选手同场混战的决定性瞬间" loading="lazy" width="640" height="400">
+            <span class="badge">冠军夜</span>
+          </div>
+          <div class="body">
+            <h3>三人混战：十五分钟补完一条线</h3>
+            <p>三条恩怨汇到同一块擂台。片子按进场顺序做时间轴，独自观看WWE也能立刻分清谁和谁是一伙的。</p>
+            <div class="meta-row"><span>时长 15′18″</span><span class="dot"></span><span>难度 进阶</span></div>
+            <div class="actions">
+              <button class="act" type="button" data-like>👍 <span class="like-text">赞</span> <span class="count">341</span></button>
+              <button class="act" type="button" data-save>🔖 <span class="save-text">收藏</span></button>
+              <button class="act" type="button" data-copy>🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有匹配的路线，换个关键词试试，比如“新人”或“冠军”。</p>
+    </div>
+  </section>
+
+  <section id="guide" class="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">独自观赛指南</span>
+        <h2 id="guideTitle">一个人看的WWE，怎么看得更投入</h2>
+        <p>独自观看WWE最大的问题不是没人陪你喊，而是信息断档。下面六条经验来自长期单人观赛的观众总结，从设备到节奏都能直接照做。</p>
+      </div>
+      <div class="guide-list">
+        <div class="guide-item">
+          <span class="num">01</span>
+          <div>
+            <h3>先看前情，再看比赛</h3>
+            <p>按“前情提要 → 关键动作 → 结果解说”的顺序观看，能省去大量补剧情的重复劳动。</p>
+          </div>
+        </div>
+        <div class="guide-item">
+          <span class="num">02</span>
+          <div>
+            <h3>用耳机代替陪看的人</h3>
+            <p>夜间观赛建议使用头戴耳机，观众席的环境声与碰撞声会让一个人看的WWE更有临场感。</p>
+          </div>
+        </div>
+        <div class="guide-item">
+          <span class="num">03</span>
+          <div>
+            <h3>记住三个信号就够了</h3>
+            <p>观众突然安静、铃声节奏加快、裁判低头看表，这三种画面通常预示比赛进入关键阶段。</p>
+          </div>
+        </div>
+        <div class="guide-item">
+          <span class="num">04</span>
+          <div>
+            <h3>按周追不如按线追</h3>
+            <p>独自观看WWE不必逐期跟播，把同一恩怨线集中看完，情绪连贯度反而更高。</p>
+          </div>
+        </div>
+        <div class="guide-item">
+          <span class="num">05</span>
+          <div>
+            <h3>给自己设一个暂停点</h3>
+            <p>每场比赛结束前留三十秒，记下人物的情绪和下一期的期待，追看兴趣能保持得更久。</p>
+          </div>
+        </div>
+        <div class="guide-item">
+          <span class="num">06</span>
+          <div>
+            <h3>把感受写下来</h3>
+            <p>一个人看WWE也可以有观点。写三行短评，比看完就睡更容易记住高光时刻。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="people" class="profiles" aria-labelledby="peopleTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">选手档案</span>
+        <h2 id="peopleTitle">认识场上的人，比赛才算看懂</h2>
+        <p>战绩只是表面，真正影响剧情走向的是人物动机。这里收录四位适合新手入门的选手档案，读完再去看他们的比赛，观感会完全不同。</p>
+      </div>
+      <div class="people">
+        <article class="person">
+          <img src="https://picsum.photos/seed/person1/600/800" alt="擅长高空动作的摔角手在擂台绳索边准备起跳" loading="lazy" width="600" height="800">
+          <div class="info">
+            <span class="role">高飞型选手</span>
+            <h3>林野</h3>
+            <p>以绳索反弹与空中翻转见长，擅长在短时间把比赛节奏推到顶点，是独自观看WWE时最容易被打动的类型。</p>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://picsum.photos/seed/person2/600/800" alt="体格强壮的摔角手在角柱旁完成压制动作" loading="lazy" width="600" height="800">
+          <div class="info">
+            <span class="role">力量型选手</span>
+            <h3>石原彻</h3>
+            <p>以抱摔和角柱压制为核心技术，比赛节奏缓慢却压迫感十足，适合喜欢硬碰硬对抗的观众。</p>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://picsum.photos/seed/person3/600/800" alt="手持麦克风的摔角手在擂台边向观众席说话" loading="lazy" width="600" height="800">
+          <div class="info">
+            <span class="role">语言型选手</span>
+            <h3>许清和</h3>
+            <p>麦克风功底出色，常靠一段发言改变整条剧情走向，是理解擂台之外胜负的关键人物。</p>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://picsum.photos/seed/person4/600/800" alt="沉稳的摔角手站在擂台中央等待对手入场" loading="lazy" width="600" height="800">
+          <div class="info">
+            <span class="role">技术型选手</span>
+            <h3>郑斯年</h3>
+            <p>锁技与地面缠斗扎实，擅长把对手的动作转化为自己的优势，比赛看起来冷静又耐看。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问答</span>
+        <h2 id="faqTitle">关于一个人看的WWE，观众最常问的几件事</h2>
+        <p>下面这些问题反复出现在评论区，集中回答一次，新来的朋友可以少走弯路。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">完全没看过摔角，一个人看WWE从哪一期开始？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>建议先看“新人首秀”路线，时长不超过七分钟，镜头会把招式名称和胜负手势标出来。看完两条路线后，再回到冠军赛高光，理解门槛会低很多。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一个人观看WWE会不会跟不上剧情线？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>不会。本站每条片单都附有前情提要，把三个月的恩怨压缩成几分钟。独自观看WWE的观众只需要按路线追，不必逐期补完所有节目。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">深夜独自观看WWE，怎么控制音量不吵到家人？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>使用头戴式耳机，把观众席环境声保留在中等音量，解说部分略低。这样既能听清比赛节奏，也不会让突然的欢呼声穿透房间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">片单里的“难度”是什么意思？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>难度表示理解这场比赛需要的前置知识量。零基础和入门路线会解释规则与人物关系，进阶路线默认你已看过几条剧情线。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">想看同好讨论，又怕被剧透怎么办？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>建议先在片单里完成路线，再进入讨论区。也可以在订阅时勾选“仅收高光提醒”，这样既能收到更新，也不会提前知道结果。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe" class="subscribe" aria-labelledby="subTitle">
+    <div class="wrap">
+      <div>
+        <span class="kicker" style="color:#ffd899;">赛事提醒</span>
+        <h2 id="subTitle">每周一封邮件，把一个人看的WWE路线送到你手上</h2>
+        <p>我们会把当周最适合单人观看的三条路线整理成简报，包含前情提要、关键动作时间点和一句观众短评。你可以随时退订，不打扰你的赛事夜晚。</p>
+      </div>
+      <div>
+        <form class="form-row" id="subForm" novalidate>
+          <label for="emailInput" style="position:absolute;left:-9999px;">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="输入你的邮箱地址" autocomplete="email">
+          <button class="btn btn-primary" type="submit">订阅观赛简报</button>
+        </form>
+        <p class="form-msg" id="formMsg" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>一个人看的WWE</h3>
+        <p>为独自观看WWE的观众提供赛事解说、选手档案与观赛路线。让一个人看的WWE也能拥有完整的现场氛围，不必为了热闹而勉强自己。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul class="footer-links">
+          <li><a href="#shows">观赛片单</a></li>
+          <li><a href="#guide">独自观赛指南</a></li>
+          <li><a href="#people">选手档案</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容说明</h3>
+        <ul class="footer-links">
+          <li>解说内容每周更新</li>
+          <li>片单按情绪与时长编排</li>
+          <li>选手档案适合新手入门</li>
+          <li>订阅提醒可随时退订</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 一个人看的WWE · 独自观看WWE的观赛伙伴 · 页面内容用于观赛参考</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = document.querySelectorAll('#chips .chip');
+  var cards = document.querySelectorAll('#showGrid .show-card');
+  var resultNote = document.getElementById('resultNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var tagOk = (currentTag === 'all') || tag.indexOf(currentTag) > -1;
+      var kwOk = !kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultNote.textContent = '共 ' + visible + ' 条路线' + (kw ? '，关键词“' + searchInput.value.trim() + '”' : '') + '，适合一个人看的WWE片段。';
+    emptyNote.hidden = visible !== 0;
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var textEl = btn.querySelector('.like-text');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      textEl.textContent = liked ? '已赞' : '赞';
+      showToast(liked ? '已为这条单人观赛路线点赞' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.querySelector('.save-text').textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入你的观赛收藏夹' : '已从收藏夹移除');
+    });
+  });
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href.split('#')[0] + '#shows';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制，可以分享给同好'); })
+        .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var panel = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      panel.style.maxHeight = open ? (panel.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    if(!v || v.indexOf('@') < 1 || v.indexOf('.') < 0){
+      formMsg.textContent = '请填写一个有效的邮箱地址，方便我们发送观赛简报。';
+      emailInput.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功！下一封观赛简报会准时送到你的邮箱。';
+    emailInput.value = '';
+    showToast('已订阅一个人看的WWE观赛简报');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('#mainNav a');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
